@@ -5,5 +5,5 @@
 
 **NOTA**:
 * si no sabes si está en serie o paralelo, mide el voltaje: 
-    *serie: V = NO cte
-    *paralelo: V = cte
+    * serie: V = NO cte
+    * paralelo: V = cte
