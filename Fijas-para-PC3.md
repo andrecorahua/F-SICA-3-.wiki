@@ -8,3 +8,5 @@ EN ESPIRAS, LOS VECTORES SE CANCELAN
 <img width="999" height="557" alt="image" src="https://github.com/user-attachments/assets/217cf80d-d877-421e-addd-5dc2dc8e2588" />
 REGLA DE LA MANO DERECHA: 
 <img width="234" height="215" alt="image" src="https://github.com/user-attachments/assets/f9fc2b15-c3fa-49a3-bba0-18faada9090a" />
+como la carga ("q") es negativa (-), entonces la fuerza magnética apunta hacia la palma:
+<img width="948" height="513" alt="image" src="https://github.com/user-attachments/assets/3ac16398-bc8b-4fc2-849e-cef0afc83237" />
