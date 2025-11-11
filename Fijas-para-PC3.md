@@ -4,3 +4,5 @@
 
 EN ESPIRAS, LOS VECTORES SE CANCELAN
 <img width="354" height="327" alt="image" src="https://github.com/user-attachments/assets/d5f2a131-6762-4498-bb88-c90bf5157cea" />
+
+<img width="999" height="557" alt="image" src="https://github.com/user-attachments/assets/217cf80d-d877-421e-addd-5dc2dc8e2588" />
